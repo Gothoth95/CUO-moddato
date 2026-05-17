@@ -1,0 +1,33 @@
+# Segreti e dati locali
+ClassicUO/settings.json
+**/settings.json
+!**/settings.example.json
+
+# Profili e log di gioco
+ClassicUO/Data/Profiles/
+ClassicUO/Data/Plugins/ClassicAssist/Profiles/
+ClassicUO/Data/Plugins/ClassicAssist/Backup/
+ClassicUO/Data/Plugins/ClassicAssist/Screenshots/
+ClassicUO/Logs/
+ClassicUO/Data/Plugins/**/macros.db
+**/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# EffyAssistant runtime
+effyassistant_*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build plugin locale
+ClassicUO_Plugin/bin/
+ClassicUO_Plugin/obj/
+*.user

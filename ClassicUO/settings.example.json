@@ -1,0 +1,26 @@
+{
+  "username": "",
+  "password": "",
+  "ip": "login.example.com",
+  "port": 2593,
+  "ignore_relay_ip": false,
+  "ultimaonlinedirectory": "C:/Path/To/Ultima Online",
+  "profilespath": "",
+  "clientversion": "7.0.113",
+  "lang": "ENU",
+  "lastservernum": 1,
+  "last_server_name": "",
+  "fps": 60,
+  "screen_scale": 1.0,
+  "saveaccount": false,
+  "autologin": false,
+  "reconnect": false,
+  "login_music": true,
+  "login_music_volume": 70,
+  "fixed_time_step": true,
+  "run_mouse_in_separate_thread": true,
+  "encryption": 0,
+  "plugins": [
+    "ClassicAssist/ClassicAssist.dll"
+  ]
+}

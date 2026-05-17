@@ -1,0 +1,34 @@
+{
+  "LanguageOverride": "Default",
+  "LastProfile": "default",
+  "UpdateGumpVersion": "0.0",
+  "SavePasswords": false,
+  "SavePasswordsOnlyBlank": false,
+  "UserId": "b001c307-19f1-44e3-a2df-d62d9ab4c11d",
+  "UseCUOClilocLanguage": false,
+  "ProfileDirectory": "Profiles",
+  "GlobalDirectory": ".",
+  "DebugWindowOptions": {},
+  "WindowWidth": 760.0,
+  "WindowHeight": 570.4,
+  "Backup": {
+    "Enabled": true,
+    "Days": 7,
+    "LastBackup": "2026-05-17T10:38:48.5119662+02:00",
+    "Hashes": {
+      "C:\\Users\\MennE\\Desktop\\EffyAssistant\\ClassicUO\\Data\\Plugins\\ClassicAssist\\Assistant.json": "A1B7556092306D816ED698BD9F9E5508DD755285",
+      "C:\\Users\\MennE\\Desktop\\EffyAssistant\\ClassicUO\\Data\\Plugins\\ClassicAssist\\Profiles\\default": "7D3737F3CFC2414007735E4FE72E8BEBD618991F",
+      "C:\\Users\\MennE\\Desktop\\EffyAssistant\\ClassicUO\\Data\\Plugins\\ClassicAssist\\Hotkeys.json": "AC9FCB834B966AEC2C08CDCB5607EC0BF3463F00",
+      "C:\\Users\\MennE\\Desktop\\EffyAssistant\\ClassicUO\\Data\\Plugins\\ClassicAssist\\Skills.json": "730B9A93734F5D396B1D3E04568B3FDCD60B8AB5"
+    },
+    "Provider": {
+      "Name": "ClassicAssist.Data.Backup.LocalBackupProvider",
+      "BackupPath": "Backup",
+      "FirstRun": false,
+      "Incremental": false
+    }
+  },
+  "Profiles": [],
+  "SavedPasswords": [],
+  "Assemblies": []
+}

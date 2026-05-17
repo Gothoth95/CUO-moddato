@@ -1,0 +1,2 @@
+# EffyAssistant usa solo libreria standard Python 3.10+
+# tkinter è incluso nell'installer Python su Windows (opzione tcl/tk)
